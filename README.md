@@ -85,7 +85,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Shivanshu-Kr-Singh/BTP">FoodoBERT</a></h4>
+      <h4><a href="https://github.com/Shivanshu-Kr-Singh/FoodoBERT">FoodoBERT</a></h4>
       A domain-adapted BERT and culinary knowledge-graph research system built on RecipeNLG for understanding recipes, ingredients, and cooking processes.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
